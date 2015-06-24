@@ -2,7 +2,7 @@
 ![Bản thiết kế khu lăng mộ đá 2](http://langmodaninhbinh.vn/wp-content/uploads/2015/06/ban-thiet-ke-khu-lang-mo-da-2-300x225.jpg) #Bản thiết kế khu lăng mộ đá 2<br />
 ![Bản thiết kế khu lăng mộ đá 3](http://langmodaninhbinh.vn/wp-content/uploads/2015/06/ban-thiet-ke-khu-lang-mo-da-3-300x225.jpg) #Bản thiết kế khu lăng mộ đá 3<br />
 ![Bản thiết kế khu lăng mộ đá 4](http://langmodaninhbinh.vn/wp-content/uploads/2015/06/ban-thiet-ke-khu-lang-mo-da-4-300x225.jpg) #Bản thiết kế khu lăng mộ đá 4<br />
-![Bản thiết kế khu lăng mộ đá 5](http://langmodaninhbinh.vn/wp-content/uploads/2015/06/ban-thiet-ke-khu-lang-mo-da-5-300x225.jpg) #Bản thiết kế khu lăng mộ đá 5<br />
+![Bản thiết kế khu lăng mộ đá 5](http://langmodaninhbinh.vn/wp-content/uploads/2015/06/ban-thiet-ke-khu-lang-mo-da-5-300x248.jpg) #Bản thiết kế khu lăng mộ đá 5<br />
 ![Bản thiết kế khu lăng mộ đá 6](http://langmodaninhbinh.vn/wp-content/uploads/2015/06/ban-thiet-ke-khu-lang-mo-da-6-300x225.jpg) #Bản thiết kế khu lăng mộ đá 6<br />
 ![Bản thiết kế khu lăng mộ đá 7](http://langmodaninhbinh.vn/wp-content/uploads/2015/06/ban-thiet-ke-khu-lang-mo-da-7-300x225.jpg) #Bản thiết kế khu lăng mộ đá 7<br />
 ![Bản thiết kế khu lăng mộ đá 8](http://langmodaninhbinh.vn/wp-content/uploads/2015/06/ban-thiet-ke-khu-lang-mo-da-8-300x225.jpg) #Bản thiết kế khu lăng mộ đá 8<br />

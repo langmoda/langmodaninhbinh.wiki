@@ -1,0 +1,1 @@
+![Bản thiết kế khu lăng mộ đá 1](http://langmodaninhbinh.vn/wp-content/uploads/2015/06/ban-thiet-ke-khu-lang-mo-da-1-250x300.jpg) # Bản thiết kế khu lăng mộ đá 1<br />

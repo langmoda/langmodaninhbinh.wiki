@@ -4,4 +4,4 @@ Lăng mộ đá Ninh Bình chuyên nhận thiết kế bản vẽ và thi công 
 
 [![](http://langmodaninhbinh.vn/wp-content/uploads/images/lang-mo-da/lang-mo-da-dep%20(10)-300x225.jpg)](http://langmodaninhbinh.vn/san-pham/lang-mo-da/lang-mo-da-dep-10/)
 
-[![]http://langmodaninhbinh.vn/wp-content/uploads/images/lang-mo-da/lang-mo-da-dep%20(11)-300x225.jpg)](http://langmodaninhbinh.vn/san-pham/lang-mo-da/lang-mo-da-dep-11/)
+[![](http://langmodaninhbinh.vn/wp-content/uploads/images/lang-mo-da/lang-mo-da-dep%20(11)-300x225.jpg)](http://langmodaninhbinh.vn/san-pham/lang-mo-da/lang-mo-da-dep-11/)
